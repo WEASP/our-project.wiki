@@ -1,1 +1,1 @@
-Welcome to the our-project wiki!
+点击相应的Pages来查看相应的文档
